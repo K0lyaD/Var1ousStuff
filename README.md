@@ -1,27 +1,55 @@
-# vite-react-starter
+# Project Marketplace — Var1ousStuff
 
-A basic starter template for building React apps with Vite.
+Командний проєкт маркетплейсу Var1ousStuff.
 
-Create a new local app like this:
+## Про проєкт
 
-```sh
-# Fetch files from this repo
-npx tiged amannn/vite-react-starter YOUR_FOLDER_NAME
+Ми створюємо маркетплейс і розробляємо його поступово: починаємо зі структури
+сторінок, HTML, CSS та JavaScript. React та інші інструменти можна додавати в
+міру того, як команда буде готова їх використовувати.
 
-# Install dependencies
+Проєкт створено на основі
+[Vite React Starter](https://github.com/amannn/vite-react-starter).
+
+## Технології
+
+- Vite — локальний сервер розробки та збірка проєкту
+- HTML — структура сторінок
+- CSS — стилі
+- JavaScript — поведінка сторінок
+- React і TypeScript — файли стартового шаблону; команді ще належить узгодити,
+  коли й як використовувати їх у розробці
+
+## Запуск проєкту
+
+Після клонування репозиторію встанови залежності:
+
+```bash
 npm install
 ```
 
-## Workflows
+Запусти локальний сервер:
 
-```sh
-# Start the development server
+```bash
 npm run dev
-
-# Lint for TypeScript and ESLint errors
-npm run lint
-
-# Run the app in production
-npm run build
-npm run start
 ```
+
+## Перевірка проєкту
+
+```bash
+npm run lint
+npm run build
+```
+
+## Робота в команді
+
+- Перед початком задачі узгоджуй із командою файли або секцію, над якими
+  працюєш.
+- Для окремих задач створюй окремі Git-гілки.
+- Перед злиттям змін перевіряй, що проєкт запускається і збирається.
+- Не додавай до Git `node_modules`, файли збірки чи секрети з `.env`.
+
+## Поточний етап
+
+- Створено базову структуру сторінки.
+- Розмітка й стилі поділені на секції.
