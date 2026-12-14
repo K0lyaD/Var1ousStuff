@@ -1,0 +1,11 @@
+/* Base styles */
+
+@import './base.css';
+
+/* Sections styles */
+
+@import './header.css';
+@import './mobile-menu.css';
+@import './hero.css';
+@import './сatalog.css';
+@import './footer.css';
